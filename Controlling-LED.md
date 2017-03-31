@@ -11,12 +11,12 @@ In the example above, the device will listen for messages on s1/cmd
 To control the led
 
 send message
-ledcolor <color>
+```ledcolor <color>```
 e.g. 
-ledcolor blue
+```ledcolor blue```
 
 supported are
-
+```
 red
 blue
 green
@@ -29,11 +29,11 @@ lila
 violet
 mblue
 cyan
-
+```
 It you can also send a sequence of colors, each color is 333ms. Like this
-ledcolor seqrbrb
+```ledcolor seqrbrb```
 will blink red blue red blue. Letters are:
-
+```
 'r': red
 'b': mblue
 'g': green
@@ -45,6 +45,10 @@ will blink red blue red blue. Letters are:
 'm': mblue
 'n': black / none
 'd': olD / Previous color
+```
 
+you can also control the brightness by adding a number before each letter
+```ledcolor seq90r60r90r60r90r60r```
+100 is black, 10 is maxmum bightness, 1 is auto brightness based on the built-in light sensor (which needs to be enabled in Settings (and device restarted))
 
 
